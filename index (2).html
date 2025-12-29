@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chat UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+
+  <!-- Chat Box -->
+  <div class="w-96 bg-white rounded-xl shadow-lg flex flex-col">
+
+    <!-- Header -->
+    <div class="p-4 border-b font-semibold text-indigo-600">
+      Chat with Alex
+    </div>
+
+    <!-- Messages -->
+    <div class="flex-1 p-4 space-y-3 overflow-y-auto">
+      <div class="bg-gray-200 p-2 rounded-lg w-fit">
+        Hi! 👋
+      </div>
+
+      <div class="bg-indigo-600 text-white p-2 rounded-lg w-fit ml-auto">
+        Hello! How are you?
+      </div>
+
+      <div class="bg-gray-200 p-2 rounded-lg w-fit">
+        I’m good 😊
+      </div>
+    </div>
+
+    <!-- Input -->
+    <div class="p-3 border-t flex">
+      <input
+        type="text"
+        placeholder="Type a message..."
+        class="flex-1 border rounded-lg px-3 py-2 focus:outline-none"
+      />
+      <button class="ml-2 bg-indigo-600 text-white px-4 rounded-lg">
+        Send
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>
